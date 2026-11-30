@@ -1,0 +1,10 @@
+# Compilación de ROS2 y salidas que se regeneran
+ros2_ws/build/
+ros2_ws/install/
+ros2_ws/log/
+docker/salida/
+__pycache__/
+*.pyc
+# Grabaciones pesadas (súbalas a otro lugar si las necesita)
+*.mcap
+*.db3
