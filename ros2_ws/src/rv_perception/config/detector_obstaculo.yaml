@@ -1,0 +1,16 @@
+detector_obstaculo:
+  ros__parameters:
+    topico_camara: "/camera/image_raw"
+
+    rojo1_min: [0, 100, 50]
+    rojo1_max: [10, 255, 255]
+
+    rojo2_min: [170, 100, 50]
+    rojo2_max: [179, 255, 255]
+
+    area_minima: 20.0
+
+    altura_camara: 0.30
+    inclinacion_camara: 0.4363
+    fov_horizontal: 1.5708
+    avance_camara: 0.09

@@ -1,0 +1,25 @@
+control_autonomo:
+  ros__parameters:
+    velocidad_lineal: 0.10
+    kp: 2.0
+    angular_maxima: 0.8
+    frecuencia_control: 20.0
+    area_alerta: 100.0
+    base_alerta: 0.32
+    timeout_visual: 0.5
+
+    ancho_real_pista: 0.60
+    desplazamiento_lateral: 0.17
+    velocidad_evasion: 0.08
+    tolerancia_lateral: 0.04
+    base_seguridad: 0.65
+
+    kp_lateral: 4.0
+    kp_orientacion: 1.8
+    tolerancia_metros: 0.025
+    tolerancia_angular: 0.10
+
+    velocidad_rebase: 0.05
+    separacion_minima: 0.15
+    limite_lateral: 0.20
+    distancia_critica: 0.35

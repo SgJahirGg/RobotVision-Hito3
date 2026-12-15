@@ -20,6 +20,8 @@ setup(
     entry_points={
         "console_scripts": [
             "visor_camara = rv_perception.visor_camara:main",
+	    "detector_pista = rv_perception.detector_pista:main",
+	    "detector_obstaculo = rv_perception.detector_obstaculo:main",
         ],
     },
 )

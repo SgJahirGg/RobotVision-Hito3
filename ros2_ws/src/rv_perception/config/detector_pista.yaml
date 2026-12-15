@@ -1,0 +1,7 @@
+detector_pista:
+  ros__parameters:
+    topico_camara: "/camera/image_raw"
+    umbral_blanco: 150
+    roi_inicio: 0.55
+    roi_fin: 0.80
+    area_minima: 15.0
